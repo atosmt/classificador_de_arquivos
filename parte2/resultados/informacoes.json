@@ -1,0 +1,38 @@
+{
+  "melhor_modelo": "MobileNetV2",
+  "classes": [
+    "invalido",
+    "rg_antigo",
+    "rg_novo"
+  ],
+  "tamanho": [
+    224,
+    224
+  ],
+  "tensorflow": "2.21.0",
+  "keras": "3.15.1",
+  "divisao_por_grupo": false,
+  "meta_numerica_recall": true,
+  "metricas_teste": {
+    "MobileNetV2": {
+      "accuracy": 1.0,
+      "precision_macro": 1.0,
+      "recall_macro": 1.0,
+      "f1_macro": 1.0,
+      "menor_recall": 1.0,
+      "recall_invalido": 1.0,
+      "recall_rg_antigo": 1.0,
+      "recall_rg_novo": 1.0
+    },
+    "EfficientNetB0": {
+      "accuracy": 1.0,
+      "precision_macro": 1.0,
+      "recall_macro": 1.0,
+      "f1_macro": 1.0,
+      "menor_recall": 1.0,
+      "recall_invalido": 1.0,
+      "recall_rg_antigo": 1.0,
+      "recall_rg_novo": 1.0
+    }
+  }
+}

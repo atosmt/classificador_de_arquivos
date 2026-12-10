@@ -1,0 +1,138 @@
+{
+  "MobileNetV2": {
+    "matriz": [
+      [
+        15,
+        0,
+        0
+      ],
+      [
+        0,
+        15,
+        0
+      ],
+      [
+        0,
+        0,
+        15
+      ]
+    ],
+    "relatorio": {
+      "invalido": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 15.0
+      },
+      "rg_antigo": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 15.0
+      },
+      "rg_novo": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 15.0
+      },
+      "accuracy": 1.0,
+      "macro avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 45.0
+      },
+      "weighted avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 45.0
+      }
+    }
+  },
+  "gradcam": {
+    "invalido": {
+      "linha": 2,
+      "coluna": 5,
+      "grade": [
+        7,
+        7
+      ],
+      "previsto": "invalido",
+      "confianca": 0.9998353719711304
+    },
+    "rg_antigo": {
+      "linha": 4,
+      "coluna": 3,
+      "grade": [
+        7,
+        7
+      ],
+      "previsto": "rg_antigo",
+      "confianca": 0.9997368454933167
+    },
+    "rg_novo": {
+      "linha": 3,
+      "coluna": 1,
+      "grade": [
+        7,
+        7
+      ],
+      "previsto": "rg_novo",
+      "confianca": 0.9999892711639404
+    }
+  },
+  "EfficientNetB0": {
+    "matriz": [
+      [
+        15,
+        0,
+        0
+      ],
+      [
+        0,
+        15,
+        0
+      ],
+      [
+        0,
+        0,
+        15
+      ]
+    ],
+    "relatorio": {
+      "invalido": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 15.0
+      },
+      "rg_antigo": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 15.0
+      },
+      "rg_novo": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 15.0
+      },
+      "accuracy": 1.0,
+      "macro avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 45.0
+      },
+      "weighted avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 45.0
+      }
+    }
+  }
+}
