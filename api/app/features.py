@@ -29,7 +29,7 @@ def ler_melhor_texto(imagem_bgr: np.ndarray):
         cinza = cv2.cvtColor(rotacionada, cv2.COLOR_BGR2GRAY)
         dados = pytesseract.image_to_data(
             cinza, lang='por', config='--psm 6', output_type=Output.DICT,
-            timeout=12,
+            timeout=60,
         )
         palavras, confiancas = [], []
         for palavra, conf in zip(dados['text'], dados['conf']):
