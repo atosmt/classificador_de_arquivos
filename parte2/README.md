@@ -44,6 +44,6 @@ Na pasta api: `python -m pip install -r requirements-dev.txt` e `python -m pytes
 - `resultados/verificacao_modelos.json`: matrizes e relatório confirmados por reavaliação dos pesos, com Keras 3.13.2/PyTorch (arquiteturas reconstruídas, sem novo treino).
 - `resultados/gradcam_anonimizado.png`: mapas de calor reais e miniaturas fortemente reduzidas, sem texto legível. A versão está incorporada no notebook.
 - `resultados/EfficientNetB0.keras`: segundo modelo treinado. O MobileNetV2 selecionado está em `api/modelos/melhor_modelo.keras`.
-- Para demonstrar a API sem abrir o Swagger, execute `python demo_parte2.py caminho/imagem.jpg` na pasta api. Use apenas imagens autorizadas. O modo texto depende do artefato original da parte 1.
+- Demonstre os três modos pelo Swagger, usando imagens autorizadas.
 
 O código da parte 1 permanece inalterado. Não publique o dataset, o CSV privado ou os documentos originais. Se o Git ignorar o Grad-CAM PNG, o notebook já contém a figura; se quiser publicar o PNG anonimizado, revise a imagem e adicione explicitamente apenas esse arquivo.
