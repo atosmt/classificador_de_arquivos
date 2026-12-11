@@ -47,3 +47,7 @@ Na pasta api: `python -m pip install -r requirements-dev.txt` e `python -m pytes
 - Demonstre os três modos pelo Swagger, usando imagens autorizadas.
 
 O código da parte 1 permanece inalterado. Não publique o dataset, o CSV privado ou os documentos originais. Se o Git ignorar o Grad-CAM PNG, o notebook já contém a figura; se quiser publicar o PNG anonimizado, revise a imagem e adicione explicitamente apenas esse arquivo.
+
+## Métricas na API
+
+`GET /metricas` retorna acurácia, precisão, recall, F1-score e matrizes de confusão dos dois modelos de imagem no conjunto de teste (45 imagens). Os valores vão de 0 a 1; não são a confiança de uma previsão individual. A resposta inclui a limitação da divisão dos dados. A rota não executa OCR nem redes neurais.
