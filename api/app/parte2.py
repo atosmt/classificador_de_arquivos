@@ -41,22 +41,29 @@ def classificar_imagem(imagem):
             'probabilidades': {classe: float(p) for classe, p in zip(CLASSES, probs)}}
 
 
+
 def executar(dados, modo):
     imagem = decodificar_imagem(dados)
     resultado = {'modo': modo}
+
     try:
         if modo in ('texto', 'ambos'):
             resultado['texto'] = prever(extrair_features(imagem))
+
         if modo in ('imagem', 'ambos'):
             resultado['imagem'] = classificar_imagem(dados)
-          
+
     except Exception as erro:
-    import logging
-    logging.getLogger("uvicorn.error").exception(
-        "Erro durante a classificacao"
-    )
-    raise HTTPException(500, 'Falha ao classificar a imagem') from erro
+        import logging
+        logging.getLogger("uvicorn.error").exception(
+            "Erro durante a classificacao"
+        )
+        raise HTTPException(
+            500, 'Falha ao classificar a imagem'
+        ) from erro
+
     return resultado
+
 
 @app.post('/classificar')
 async def classificar(arquivo: UploadFile = File(...),
