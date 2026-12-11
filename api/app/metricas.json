@@ -1,0 +1,70 @@
+{
+  "conjunto": "teste",
+  "total_imagens": 45,
+  "melhor_modelo": "MobileNetV2",
+  "ordem_classes": [
+    "invalido",
+    "rg_antigo",
+    "rg_novo"
+  ],
+  "escala": "0 a 1; 1.0 = 100%",
+  "modelos": {
+    "MobileNetV2": {
+      "acuracia": 1,
+      "precisao_macro": 1,
+      "recall_macro": 1,
+      "f1_score_macro": 1,
+      "recall_por_classe": {
+        "invalido": 1,
+        "rg_antigo": 1,
+        "rg_novo": 1
+      },
+      "matriz_confusao": [
+        [
+          15,
+          0,
+          0
+        ],
+        [
+          0,
+          15,
+          0
+        ],
+        [
+          0,
+          0,
+          15
+        ]
+      ]
+    },
+    "EfficientNetB0": {
+      "acuracia": 1,
+      "precisao_macro": 1,
+      "recall_macro": 1,
+      "f1_score_macro": 1,
+      "recall_por_classe": {
+        "invalido": 1,
+        "rg_antigo": 1,
+        "rg_novo": 1
+      },
+      "matriz_confusao": [
+        [
+          15,
+          0,
+          0
+        ],
+        [
+          0,
+          15,
+          0
+        ],
+        [
+          0,
+          0,
+          15
+        ]
+      ]
+    }
+  },
+  "limitacao": "Divisão sem agrupamento por documento original; imagens aumentadas podem superestimar as métricas. Não representam confiança de uma previsão individual."
+}

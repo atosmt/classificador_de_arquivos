@@ -25,3 +25,15 @@ def test_modos(monkeypatch, tmp_path):
         resposta = client.post('/classificar', params={'modo': 'outro'},
                                files={'arquivo': ('teste.png', buffer.getvalue(), 'image/png')})
         assert resposta.status_code == 422
+
+
+def test_metricas():
+    with TestClient(parte2.app) as client:
+        resposta = client.get('/metricas')
+        assert resposta.status_code == 200
+        dados = resposta.json()
+        assert dados['total_imagens'] == 45
+        assert dados['melhor_modelo'] == 'MobileNetV2'
+        assert dados['modelos']['MobileNetV2']['acuracia'] == 1.0
+        assert dados['modelos']['EfficientNetB0']['recall_macro'] == 1.0
+        assert dados['limitacao']

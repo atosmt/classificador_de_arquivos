@@ -82,3 +82,11 @@ async def classificar(arquivo: UploadFile = File(...),
         raise HTTPException(503, 'Modelo de imagem indisponível')
     async with LIMITE_PROCESSAMENTOS:
         return await run_in_threadpool(executar, dados, modo)
+
+
+@app.get('/metricas', summary='Métricas dos modelos de imagem')
+def metricas():
+    """Retorna os resultados salvos do conjunto de teste, sem executar os modelos."""
+    import json
+    caminho = Path(__file__).with_name('metricas.json')
+    return json.loads(caminho.read_text(encoding='utf-8'))
